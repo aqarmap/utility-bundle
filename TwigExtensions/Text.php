@@ -11,7 +11,7 @@ use Twig\TwigFilter;
 class Text extends AbstractExtension
 {
 
-    public function getFilters()
+    public function getFilters(): array
     {
         return [
             new TwigFilter('chunk_pad', [$this, 'chunkPad']),

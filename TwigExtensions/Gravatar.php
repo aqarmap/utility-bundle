@@ -14,7 +14,7 @@ class Gravatar extends AbstractExtension
 {
     const GRAVATAR_URL = "https://www.gravatar.com/avatar/";
 
-    public function getFilters()
+    public function getFilters(): array
     {
         return [
             new TwigFilter('gravatar', [$this, 'getGravatarImage']),
